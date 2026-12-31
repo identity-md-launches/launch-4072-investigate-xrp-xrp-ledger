@@ -1,0 +1,570 @@
+{
+ "cutoff_utc": "2026-12-31T21:46:52Z",
+ "usdt_usd_kraken": 0.99864,
+ "usdt_usd_coingecko": 0.998951,
+ "assets": {
+  "XRP": {
+   "quotes": {
+    "kraken_usd": {
+     "bid": 0.74178,
+     "ask": 0.74179,
+     "last": 0.74194,
+     "spread_bps": 0.1348099516700188
+    },
+    "coinbase_usd": {
+     "bid": 0.7416,
+     "ask": 0.7417,
+     "last": 0.7417,
+     "time": "2026-12-31T21:46:52.303392143Z",
+     "spread_bps": 1.3483449066269666
+    },
+    "binance_usdt": {
+     "bid": 0.7428,
+     "ask": 0.7429,
+     "last": 0.7429,
+     "closeTime_utc": "2026-12-31T21:46:54Z",
+     "last_in_usd_via_kraken_usdtusd": 0.741889656,
+     "spread_bps": 1.3461667900651408
+    },
+    "coingecko_usd_aggregate": {
+     "price": 0.742256,
+     "last_updated_utc": "2026-12-31T21:46:46Z"
+    },
+    "kraken_vs_coinbase_last_bps": 3.2358096265339142
+   },
+   "volume_24h_usd": {
+    "kraken": 23125505.551124368,
+    "coinbase": 85857400.94281587,
+    "binance_usdt_quote": 98740459.9605,
+    "coingecko_aggregate": 1373002165.458907
+   },
+   "depth": {
+    "kraken": {
+     "bid_usd_within_0.5pct": 2253593.82646295,
+     "ask_usd_within_0.5pct": 1615882.72718641,
+     "bid_usd_within_1pct": 2656485.97813404,
+     "ask_usd_within_1pct": 2498678.69984735,
+     "bid_usd_within_2pct": 2812466.26706558,
+     "ask_usd_within_2pct": 2520517.90234876,
+     "sell_10000_slippage_bps_full": 0.38080156517183994,
+     "sell_10000_slippage_bps_half_depth": 0.9228626505242143,
+     "sell_100000_slippage_bps_full": 2.199601378977123,
+     "sell_100000_slippage_bps_half_depth": 3.1368764769657,
+     "sell_1000000_slippage_bps_full": 15.003497774838115,
+     "sell_1000000_slippage_bps_half_depth": 26.3477616792851,
+     "levels_fetched": [
+      500,
+      500
+     ]
+    },
+    "coinbase": {
+     "bid_usd_within_0.5pct": 1309776.6509785447,
+     "ask_usd_within_0.5pct": 1093477.9010934776,
+     "bid_usd_within_1pct": 3997739.577643337,
+     "ask_usd_within_1pct": 1931045.2696939528,
+     "bid_usd_within_2pct": 4281233.923876341,
+     "ask_usd_within_2pct": 2022456.3331138492,
+     "sell_10000_slippage_bps_full": 0.8269468178878636,
+     "sell_10000_slippage_bps_half_depth": 1.3021767477872093,
+     "sell_100000_slippage_bps_full": 3.406188747241412,
+     "sell_100000_slippage_bps_half_depth": 5.18310685400758,
+     "sell_1000000_slippage_bps_full": 22.043913861439222,
+     "sell_1000000_slippage_bps_half_depth": 37.164959259911036,
+     "levels_fetched": [
+      1719,
+      11786
+     ]
+    },
+    "binance_usdt": {
+     "bid_usd_within_0.5pct": 1268403.7872300001,
+     "ask_usd_within_0.5pct": 944433.92986,
+     "bid_usd_within_1pct": 1560543.44967,
+     "ask_usd_within_1pct": 1255910.23342,
+     "bid_usd_within_2pct": 1871089.45836,
+     "ask_usd_within_2pct": 1271438.81712,
+     "sell_10000_slippage_bps_full": 0.7617519326252875,
+     "sell_10000_slippage_bps_half_depth": 1.1806033266792415,
+     "sell_100000_slippage_bps_full": 3.2970908329876814,
+     "sell_100000_slippage_bps_half_depth": 4.323283839035019,
+     "sell_1000000_slippage_bps_full": 16.66436328504495,
+     "sell_1000000_slippage_bps_half_depth": 67.11876702693687,
+     "levels_fetched": [
+      1000,
+      1000
+     ]
+    }
+   },
+   "returns": {
+    "kraken": {
+     "close_at_last_utc": 0.75623,
+     "r_7d": -0.0232993658542886,
+     "r_14d": 0.03217044741080444,
+     "r_30d": -0.19711431271167557,
+     "r_90d": -0.4937745170230142,
+     "r_365d": -0.5967891571404198,
+     "r_prior_7d": 0.05679305544181479
+    },
+    "coinbase": {
+     "close_at_last_utc": 0.7564,
+     "r_7d": -0.023243801652892637,
+     "r_14d": 0.032346117101132776,
+     "r_30d": -0.1969423505680008,
+     "r_90d": -0.49364038023831847,
+     "r_365d": null,
+     "r_prior_7d": 0.05691278831718294
+    },
+    "coingecko": {
+     "r_30d": -0.19673307209970525
+    }
+   },
+   "vol_ann_30d": 0.752474645049378,
+   "beta_btc_30d": 0.7528375468420282,
+   "corr_btc_30d": 0.9154445732047778,
+   "vol_ann_90d": 0.6113641409685984,
+   "beta_btc_90d": 0.8629308685901725,
+   "corr_btc_90d": 0.860113938103405,
+   "btc_relative_r_30d": -0.042885785312534175,
+   "base_rate_30d": {
+    "n_rolling_windows": 660,
+    "history_start_utc": "2025-01-11T00:00:00Z",
+    "history_end_utc": "2026-12-31T00:00:00Z",
+    "share_up": 0.3484848484848485,
+    "median_fwd_30d": -0.05131111120343623,
+    "p10_fwd_30d": -0.22969368559957326,
+    "p90_fwd_30d": 0.1703001720353563,
+    "share_abs_move_gt_1pct": 0.9515151515151515,
+    "after_negative_trailing_30d": {
+     "n": 427,
+     "share_up": 0.38173302107728335,
+     "median": -0.04174779803035311
+    },
+    "after_positive_trailing_30d": {
+     "n": 233,
+     "share_up": 0.2875536480686695,
+     "median": -0.06515578318395221
+    },
+    "non_overlapping": {
+     "n": 22,
+     "share_up": 0.3181818181818182
+    }
+   },
+   "kraken_last30d": {
+    "median_daily_usd_volume": 21829500.359897338,
+    "volume_spike_days_gt_2x_median": [
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-07",
+     "2026-12-24"
+    ],
+    "max_daily_range_pct": 34.04153846153846,
+    "max_range_day": "2026-12-04",
+    "closes_daily": {
+     "2026-12-02": 0.94641,
+     "2026-12-03": 0.92613,
+     "2026-12-04": 0.84927,
+     "2026-12-05": 0.73479,
+     "2026-12-06": 0.73715,
+     "2026-12-07": 0.76939,
+     "2026-12-08": 0.78688,
+     "2026-12-09": 0.78881,
+     "2026-12-10": 0.81523,
+     "2026-12-11": 0.78022,
+     "2026-12-12": 0.77409,
+     "2026-12-13": 0.77718,
+     "2026-12-14": 0.78535,
+     "2026-12-15": 0.74535,
+     "2026-12-16": 0.74043,
+     "2026-12-17": 0.73266,
+     "2026-12-18": 0.76127,
+     "2026-12-19": 0.77011,
+     "2026-12-20": 0.793,
+     "2026-12-21": 0.77777,
+     "2026-12-22": 0.75353,
+     "2026-12-23": 0.77849,
+     "2026-12-24": 0.77427,
+     "2026-12-25": 0.81044,
+     "2026-12-26": 0.81836,
+     "2026-12-27": 0.804,
+     "2026-12-28": 0.78879,
+     "2026-12-29": 0.77201,
+     "2026-12-30": 0.74964,
+     "2026-12-31": 0.75623
+    }
+   }
+  },
+  "QNT": {
+   "quotes": {
+    "kraken_usd": {
+     "bid": 114.79,
+     "ask": 114.86,
+     "last": 114.8,
+     "spread_bps": 6.096233398649526
+    },
+    "coinbase_usd": {
+     "bid": 114.75,
+     "ask": 114.84,
+     "last": 114.79,
+     "time": "2026-12-31T21:46:52.109597903Z",
+     "spread_bps": 7.840062720502061
+    },
+    "binance_usdt": {
+     "bid": 114.93,
+     "ask": 114.99,
+     "last": 114.96,
+     "closeTime_utc": "2026-12-31T21:46:56Z",
+     "last_in_usd_via_kraken_usdtusd": 114.80365439999999,
+     "spread_bps": 5.219206680583512
+    },
+    "coingecko_usd_aggregate": {
+     "price": 114.81,
+     "last_updated_utc": "2026-12-31T21:46:46Z"
+    },
+    "kraken_vs_coinbase_last_bps": 0.8711560240426408
+   },
+   "volume_24h_usd": {
+    "kraken": 2069841.7392112233,
+    "coinbase": 3195918.48036,
+    "binance_usdt_quote": 4270671.58211,
+    "coingecko_aggregate": 46901488.67061795
+   },
+   "depth": {
+    "kraken": {
+     "bid_usd_within_0.5pct": 147719.44328,
+     "ask_usd_within_0.5pct": 76265.34623,
+     "bid_usd_within_1pct": 251512.26162,
+     "ask_usd_within_1pct": 169080.29494,
+     "bid_usd_within_2pct": 283436.76147,
+     "ask_usd_within_2pct": 241185.73224,
+     "sell_10000_slippage_bps_full": 6.2455280582396355,
+     "sell_10000_slippage_bps_half_depth": 7.441570236899064,
+     "sell_100000_slippage_bps_full": 17.58973910293338,
+     "sell_100000_slippage_bps_half_depth": 34.61142160286923,
+     "sell_1000000_slippage_bps_full": 1544.8386976037475,
+     "sell_1000000_slippage_bps_half_depth": null,
+     "levels_fetched": [
+      500,
+      500
+     ]
+    },
+    "coinbase": {
+     "bid_usd_within_0.5pct": 207247.6645,
+     "ask_usd_within_0.5pct": 108357.34222,
+     "bid_usd_within_1pct": 306104.62466,
+     "ask_usd_within_1pct": 167133.77864,
+     "bid_usd_within_2pct": 422822.93077,
+     "ask_usd_within_2pct": 182859.69246,
+     "sell_10000_slippage_bps_full": 3.129909657819674,
+     "sell_10000_slippage_bps_half_depth": 5.0722273409142815,
+     "sell_100000_slippage_bps_full": 8.899072814944065,
+     "sell_100000_slippage_bps_half_depth": 18.933880926117475,
+     "sell_1000000_slippage_bps_full": null,
+     "sell_1000000_slippage_bps_half_depth": null,
+     "levels_fetched": [
+      494,
+      1503
+     ]
+    },
+    "binance_usdt": {
+     "bid_usd_within_0.5pct": 53004.43168,
+     "ask_usd_within_0.5pct": 51124.4693,
+     "bid_usd_within_1pct": 95503.10483,
+     "ask_usd_within_1pct": 100371.74803999999,
+     "bid_usd_within_2pct": 122668.4817,
+     "ask_usd_within_2pct": 134443.04872,
+     "sell_10000_slippage_bps_full": 6.889421999437539,
+     "sell_10000_slippage_bps_half_depth": 10.071689950615914,
+     "sell_100000_slippage_bps_full": 49.233517696805066,
+     "sell_100000_slippage_bps_half_depth": 135.0417666487569,
+     "sell_1000000_slippage_bps_full": null,
+     "sell_1000000_slippage_bps_half_depth": null,
+     "levels_fetched": [
+      793,
+      1000
+     ]
+    }
+   },
+   "returns": {
+    "kraken": {
+     "close_at_last_utc": 113.22,
+     "r_7d": -0.04439567859554361,
+     "r_14d": 0.007205764611689425,
+     "r_30d": -0.19093897384593395,
+     "r_90d": -0.538179148311307,
+     "r_365d": 0.6102972550135115,
+     "r_prior_7d": 0.05399875455920289
+    },
+    "coinbase": {
+     "close_at_last_utc": 113.37,
+     "r_7d": -0.04353328271323709,
+     "r_14d": 0.008719636978378853,
+     "r_30d": -0.19009858551221592,
+     "r_90d": -0.538170115691706,
+     "r_365d": null,
+     "r_prior_7d": 0.054631194946169526
+    },
+    "coingecko": {
+     "r_30d": -0.1903306324985773
+    }
+   },
+   "vol_ann_30d": 0.9064734756653966,
+   "beta_btc_30d": 0.7938410428972054,
+   "corr_btc_30d": 0.801310996374541,
+   "vol_ann_90d": 0.8654544388227852,
+   "beta_btc_90d": 0.9482659023918873,
+   "corr_btc_90d": 0.6676761567061181,
+   "btc_relative_r_30d": -0.035524208561956594,
+   "base_rate_30d": {
+    "n_rolling_windows": 660,
+    "history_start_utc": "2025-01-11T00:00:00Z",
+    "history_end_utc": "2026-12-31T00:00:00Z",
+    "share_up": 0.3803030303030303,
+    "median_fwd_30d": -0.050143671740489504,
+    "p10_fwd_30d": -0.21894736842105256,
+    "p90_fwd_30d": 0.2816817532158171,
+    "share_abs_move_gt_1pct": 0.9454545454545454,
+    "after_negative_trailing_30d": {
+     "n": 406,
+     "share_up": 0.4088669950738916,
+     "median": -0.04293015830310942
+    },
+    "after_positive_trailing_30d": {
+     "n": 254,
+     "share_up": 0.3346456692913386,
+     "median": -0.06260336539337391
+    },
+    "non_overlapping": {
+     "n": 22,
+     "share_up": 0.36363636363636365
+    }
+   },
+   "kraken_last30d": {
+    "median_daily_usd_volume": 1412695.9416924836,
+    "volume_spike_days_gt_2x_median": [
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06"
+    ],
+    "max_daily_range_pct": 28.258641572719647,
+    "max_range_day": "2026-12-04",
+    "closes_daily": {
+     "2026-12-02": 143.43,
+     "2026-12-03": 141.95,
+     "2026-12-04": 136.2,
+     "2026-12-05": 117.09,
+     "2026-12-06": 111.84,
+     "2026-12-07": 119.93,
+     "2026-12-08": 118.37,
+     "2026-12-09": 119.03,
+     "2026-12-10": 120.95,
+     "2026-12-11": 114.51,
+     "2026-12-12": 114.24,
+     "2026-12-13": 123.11,
+     "2026-12-14": 119.31,
+     "2026-12-15": 111.2,
+     "2026-12-16": 113.76,
+     "2026-12-17": 112.41,
+     "2026-12-18": 115.35,
+     "2026-12-19": 122.83,
+     "2026-12-20": 124.61,
+     "2026-12-21": 122.88,
+     "2026-12-22": 115.69,
+     "2026-12-23": 124.01,
+     "2026-12-24": 118.48,
+     "2026-12-25": 119.47,
+     "2026-12-26": 121.44,
+     "2026-12-27": 119.07,
+     "2026-12-28": 116.34,
+     "2026-12-29": 118.4,
+     "2026-12-30": 113.57,
+     "2026-12-31": 113.22
+    }
+   }
+  },
+  "BTC": {
+   "quotes": {
+    "kraken_usd": {
+     "bid": 49386.9,
+     "ask": 49387.0,
+     "last": 49387.0,
+     "spread_bps": 0.020248263964173698
+    },
+    "coinbase_usd": {
+     "bid": 49382.46,
+     "ask": 49382.47,
+     "last": 49382.47,
+     "time": "2026-12-31T21:46:52.270518118Z",
+     "spread_bps": 0.0020250102950586345
+    },
+    "binance_usdt": {
+     "bid": 49453.17,
+     "ask": 49453.18,
+     "last": 49453.18,
+     "closeTime_utc": "2026-12-31T21:46:55Z",
+     "last_in_usd_via_kraken_usdtusd": 49385.9236752,
+     "spread_bps": 0.0020221148595691314
+    },
+    "coingecko_usd_aggregate": {
+     "price": 49396,
+     "last_updated_utc": "2026-12-31T21:46:46Z"
+    },
+    "kraken_vs_coinbase_last_bps": 0.9173295705933171
+   },
+   "volume_24h_usd": {
+    "kraken": 437715117.1252982,
+    "coinbase": 939741946.1959546,
+    "binance_usdt_quote": 1523040331.559335,
+    "coingecko_aggregate": 32906035837.152504
+   },
+   "depth": {
+    "kraken": {
+     "bid_usd_within_0.5pct": 12531529.8306,
+     "ask_usd_within_0.5pct": 10798045.642,
+     "bid_usd_within_1pct": 15236535.2343,
+     "ask_usd_within_1pct": 14345354.3567,
+     "bid_usd_within_2pct": 16783363.7877,
+     "ask_usd_within_2pct": 16223080.8241,
+     "sell_10000_slippage_bps_full": 0.15399569099461274,
+     "sell_10000_slippage_bps_half_depth": 0.5387922410260426,
+     "sell_100000_slippage_bps_full": 1.2294454722461268,
+     "sell_100000_slippage_bps_half_depth": 1.889958077951892,
+     "sell_1000000_slippage_bps_full": 3.815972510520238,
+     "sell_1000000_slippage_bps_half_depth": 5.417893791642703,
+     "levels_fetched": [
+      500,
+      500
+     ]
+    },
+    "coinbase": {
+     "bid_usd_within_0.5pct": 6283098.175891112,
+     "ask_usd_within_0.5pct": 5260567.026112047,
+     "bid_usd_within_1pct": 15707346.76457345,
+     "ask_usd_within_1pct": 5756853.749302669,
+     "bid_usd_within_2pct": 23396896.59771367,
+     "ask_usd_within_2pct": 7717821.861027917,
+     "sell_10000_slippage_bps_full": 0.45256415382222137,
+     "sell_10000_slippage_bps_half_depth": 0.5178840155506403,
+     "sell_100000_slippage_bps_full": 0.8882849044800079,
+     "sell_100000_slippage_bps_half_depth": 1.3911449314063518,
+     "sell_1000000_slippage_bps_full": 4.511791219258265,
+     "sell_1000000_slippage_bps_half_depth": 9.100555065421068,
+     "levels_fetched": [
+      13531,
+      25295
+     ]
+    },
+    "binance_usdt": {
+     "bid_usd_within_0.5pct": 10384668.3784979,
+     "ask_usd_within_0.5pct": 9214266.7321553,
+     "bid_usd_within_1pct": 10552117.0747884,
+     "ask_usd_within_1pct": 9214266.7321553,
+     "bid_usd_within_2pct": 10552117.0747884,
+     "ask_usd_within_2pct": 9214266.7321553,
+     "sell_10000_slippage_bps_full": 0.0,
+     "sell_10000_slippage_bps_half_depth": 0.0,
+     "sell_100000_slippage_bps_full": 0.0,
+     "sell_100000_slippage_bps_half_depth": 0.0,
+     "sell_1000000_slippage_bps_full": 1.3390066341223417,
+     "sell_1000000_slippage_bps_half_depth": 3.102923849738204,
+     "levels_fetched": [
+      1000,
+      1000
+     ]
+    }
+   },
+   "returns": {
+    "kraken": {
+     "close_at_last_utc": 49944.1,
+     "r_7d": 0.0625364326044684,
+     "r_14d": 0.1355887114377181,
+     "r_30d": -0.16113910443750212,
+     "r_90d": -0.41137737465689095,
+     "r_365d": -0.435033636154879,
+     "r_prior_7d": 0.06875272846332936
+    },
+    "coinbase": {
+     "close_at_last_utc": 49949.03,
+     "r_7d": 0.06268087998919225,
+     "r_14d": 0.1356612985260217,
+     "r_30d": -0.1610774359878736,
+     "r_90d": -0.4113167044456646,
+     "r_365d": null,
+     "r_prior_7d": 0.06867576137962672
+    },
+    "coingecko": {
+     "r_30d": -0.16103143152485078
+    }
+   },
+   "vol_ann_30d": 0.9150032874611517,
+   "vol_ann_90d": 0.6093684187735813,
+   "base_rate_30d": {
+    "n_rolling_windows": 660,
+    "history_start_utc": "2025-01-11T00:00:00Z",
+    "history_end_utc": "2026-12-31T00:00:00Z",
+    "share_up": 0.47878787878787876,
+    "median_fwd_30d": -0.004949976044878013,
+    "p10_fwd_30d": -0.21822162162162162,
+    "p90_fwd_30d": 0.14508523493356873,
+    "share_abs_move_gt_1pct": 0.9242424242424242,
+    "after_negative_trailing_30d": {
+     "n": 339,
+     "share_up": 0.43952802359882004,
+     "median": -0.013003144209919881
+    },
+    "after_positive_trailing_30d": {
+     "n": 321,
+     "share_up": 0.5202492211838006,
+     "median": 0.007598505413873413
+    },
+    "non_overlapping": {
+     "n": 22,
+     "share_up": 0.5
+    }
+   },
+   "kraken_last30d": {
+    "median_daily_usd_volume": 270709918.98878735,
+    "volume_spike_days_gt_2x_median": [
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05"
+    ],
+    "max_daily_range_pct": 25.925411764705885,
+    "max_range_day": "2026-12-04",
+    "closes_daily": {
+     "2026-12-02": 59636.3,
+     "2026-12-03": 58865.8,
+     "2026-12-04": 52760.7,
+     "2026-12-05": 45432.7,
+     "2026-12-06": 43027.7,
+     "2026-12-07": 46385.8,
+     "2026-12-08": 47400.0,
+     "2026-12-09": 47285.0,
+     "2026-12-10": 50430.0,
+     "2026-12-11": 46866.6,
+     "2026-12-12": 46932.7,
+     "2026-12-13": 47602.1,
+     "2026-12-14": 47570.5,
+     "2026-12-15": 45700.0,
+     "2026-12-16": 44238.6,
+     "2026-12-17": 43980.8,
+     "2026-12-18": 44774.6,
+     "2026-12-19": 45700.1,
+     "2026-12-20": 47040.6,
+     "2026-12-21": 46404.9,
+     "2026-12-22": 44995.7,
+     "2026-12-23": 47965.6,
+     "2026-12-24": 47004.6,
+     "2026-12-25": 49183.0,
+     "2026-12-26": 49864.7,
+     "2026-12-27": 49298.1,
+     "2026-12-28": 49244.1,
+     "2026-12-29": 48968.4,
+     "2026-12-30": 48023.0,
+     "2026-12-31": 49944.1
+    }
+   }
+  }
+ },
+ "last_completed_daily_close_utc": "2026-12-31T00:00:00Z"
+}
