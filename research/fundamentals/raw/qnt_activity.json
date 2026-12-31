@@ -1,0 +1,20 @@
+{
+  "recent_7d": {
+    "from_block": 26703007,
+    "to_block": 26753035,
+    "transfers": 22013,
+    "distinct_parties": 6613,
+    "distinct_senders": 3762,
+    "distinct_receivers": 5299,
+    "gross_qnt": 617498.3966672661
+  },
+  "prior_7d": {
+    "from_block": 26652844,
+    "to_block": 26703006,
+    "transfers": 22247,
+    "distinct_parties": 6196,
+    "distinct_senders": 3588,
+    "distinct_receivers": 4999,
+    "gross_qnt": 663032.6764090986
+  }
+}

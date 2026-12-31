@@ -1,0 +1,86 @@
+{
+  "block": 26753035,
+  "source_ranking": "https://api.ethplorer.io/getTopTokenHolders/0x4a220e6096b25eadb88358cb44068a3248254675?apiKey=freekey&limit=100",
+  "holders": [
+    {
+      "address": "0x4a220e6096b25eadb88358cb44068a3248254675",
+      "balance_wei": "9550900795496848081004549"
+    },
+    {
+      "address": "0x826678ad6b1aaa5e1f20e079333d9b66ab22d78b",
+      "balance_wei": "600000000010000000000000"
+    },
+    {
+      "address": "0x48e9af81fb93d144ad4683fcf219974c8304a170",
+      "balance_wei": "599999000010000000000000"
+    },
+    {
+      "address": "0x7513ae7e87290094b17b35e26cdb537170634c57",
+      "balance_wei": "454798257450010000000000"
+    },
+    {
+      "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+      "balance_wei": "331137379598640000000000"
+    },
+    {
+      "address": "0xf3516fb9d0c114a38033e1252851447dc669e930",
+      "balance_wei": "281277936551800481237600"
+    },
+    {
+      "address": "0x33d13254497f486867608c9bec8fd97c2836ffdd",
+      "balance_wei": "280797961564370278953000"
+    },
+    {
+      "address": "0xaf99cc3b1786736a7acab781fa771e7c9c43f4e1",
+      "balance_wei": "280401206463403413705400"
+    },
+    {
+      "address": "0x9ed7f474cf149ba8b8c86ab3c2b8d533211494fe",
+      "balance_wei": "265089152598671824002690"
+    },
+    {
+      "address": "0x94e11ec19e399df87e701b4ce095a06f63823e38",
+      "balance_wei": "255675235527604199600878"
+    },
+    {
+      "address": "0x8a6ec57731e00b9feedea91ccf2404eb2672a516",
+      "balance_wei": "250406325793974324705172"
+    },
+    {
+      "address": "0x9e86b2299a73208ab7196be3148f77a88825efdd",
+      "balance_wei": "235000489172348663907636"
+    },
+    {
+      "address": "0x377b8ce04761754e8ac153b47805a9cf6b190873",
+      "balance_wei": "202547728234312928263606"
+    },
+    {
+      "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+      "balance_wei": "200000000000000000000000"
+    },
+    {
+      "address": "0x1d48963dd8fada6ab5c2c7b92eba81ecc5030270",
+      "balance_wei": "190568020000000000000000"
+    },
+    {
+      "address": "0xcffad3200574698b78f32232aa9d63eabd290703",
+      "balance_wei": "187512668260812121045315"
+    },
+    {
+      "address": "0xd2dd7b597fd2435b6db61ddf48544fd931e6869f",
+      "balance_wei": "183338937682532750628235"
+    },
+    {
+      "address": "0x790f46e4e4d55dd7e2ae05e28063e461117c557b",
+      "balance_wei": "176455729034389144401406"
+    },
+    {
+      "address": "0x8514bc22947d58e11e7c84e9e4bff5964b58f021",
+      "balance_wei": "171884453669302716496517"
+    },
+    {
+      "address": "0x5575425b4c1c6cbd772fc34a8f6d2005a0daba65",
+      "balance_wei": "166749630511043005727284"
+    }
+  ]
+}

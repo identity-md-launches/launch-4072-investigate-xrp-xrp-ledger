@@ -1,0 +1,171 @@
+{
+  "cutoff_utc": "2026-12-31T21:46:52Z",
+  "windows_utc_days": {
+    "recent": "2026-12-24/2026-12-30",
+    "prior": "2026-12-17/2026-12-23"
+  },
+  "XRP": {
+    "xrpscan_updated_at_utc": "2026-12-31T21:49:23Z",
+    "daily_metrics": {
+      "active_accounts": {
+        "recent_daily_mean": 41607.857142857145,
+        "prior_daily_mean": 40692.28571428572,
+        "recent_7d_total": 291255,
+        "prior_7d_total": 284846,
+        "relative_change_pct": 2.249987712658763
+      },
+      "new_accounts": {
+        "recent_daily_mean": 3381.8571428571427,
+        "prior_daily_mean": 3518.5714285714284,
+        "recent_7d_total": 23673,
+        "prior_7d_total": 24630,
+        "relative_change_pct": -3.885505481120588
+      },
+      "tx_count": {
+        "recent_daily_mean": 2612833.0,
+        "prior_daily_mean": 2572875.1428571427,
+        "recent_7d_total": 18289831,
+        "prior_7d_total": 18010126,
+        "relative_change_pct": 1.5530429937025358
+      },
+      "tx_success": {
+        "recent_daily_mean": 2358533.285714286,
+        "prior_daily_mean": 2328571.4285714286,
+        "recent_7d_total": 16509733,
+        "prior_7d_total": 16300000,
+        "relative_change_pct": 1.2867055214723866
+      },
+      "type-Payment": {
+        "recent_daily_mean": 605239.0,
+        "prior_daily_mean": 550571.4285714285,
+        "recent_7d_total": 4236673,
+        "prior_7d_total": 3854000,
+        "relative_change_pct": 9.929242345614941
+      },
+      "type-Batch": {
+        "recent_daily_mean": 763423.4285714285,
+        "prior_daily_mean": 736000.0,
+        "recent_7d_total": 5343964,
+        "prior_7d_total": 5152000,
+        "relative_change_pct": 3.7260093167701847
+      },
+      "exchanges": {
+        "recent_daily_mean": 124657.14285714286,
+        "prior_daily_mean": 140900.0,
+        "recent_7d_total": 872600,
+        "prior_7d_total": 986300,
+        "relative_change_pct": -11.527932677684271
+      },
+      "fees_xrp": {
+        "recent_daily_mean": 1055.0929465714285,
+        "prior_daily_mean": 961.7926387142858,
+        "recent_7d_total": 7385.650626,
+        "prior_7d_total": 6732.548471,
+        "relative_change_pct": 9.700667701290122
+      }
+    },
+    "cutoff_ledger": {
+      "index": 109370746,
+      "close_time_utc": "2026-12-31T21:46:51Z",
+      "total_xrp": 99985499692.49564
+    },
+    "fixCleanup3_5_0_enabled_at_cutoff": true
+  },
+  "BTC": {
+    "daily_metrics": {
+      "unique_addresses_new": {
+        "recent_daily_mean": 442067.14285714284,
+        "prior_daily_mean": 466574.14285714284,
+        "recent_7d_total": 3094470.0,
+        "prior_7d_total": 3266019.0,
+        "relative_change_pct": -5.252541396727938
+      },
+      "n-transactions": {
+        "recent_daily_mean": 761883.2857142857,
+        "prior_daily_mean": 515869.14285714284,
+        "recent_7d_total": 5333183.0,
+        "prior_7d_total": 3611084.0,
+        "relative_change_pct": 47.68925342085646
+      },
+      "transaction-fees": {
+        "recent_daily_mean": 2.64115174,
+        "prior_daily_mean": 2.767469527142857,
+        "recent_7d_total": 18.48806218,
+        "prior_7d_total": 19.37228669,
+        "relative_change_pct": -4.56437861027752
+      },
+      "hash-rate": {
+        "recent_daily_mean": 939226639.710828,
+        "prior_daily_mean": 843543482.9522146,
+        "recent_7d_total": 6574586477.975796,
+        "prior_7d_total": 5904804380.665503,
+        "relative_change_pct": 11.34300231017653
+      }
+    },
+    "reference_block_near_cutoff": {
+      "height": 982520,
+      "hash": "00000000000000000001b2b67980139200c5c93cb23a93b171e7ba4f8ac60c12",
+      "timestamp_utc": "2026-12-31T21:38:39.000Z",
+      "scheduled_max_issued_by_block_btc": 20132878.125
+    },
+    "latest_finished_day_supply_btc": {
+      "x": 1798588800,
+      "y": 20132437.5
+    }
+  },
+  "QNT": {
+    "ethereum_cutoff_block": {
+      "number": 26753035,
+      "hash": "0x5571847cf970b6a1c2815506f4578c3b6617cff33d88207e17bd3f0bf1622f92",
+      "timestamp": 1798753607
+    },
+    "decimals": 18,
+    "contract_total_supply_call_qnt": 45467000.0,
+    "zero_sender_transfer_event_count": 608,
+    "zero_sender_transfer_event_qnt": 24431259.031815365,
+    "latest_zero_sender_transfer_block": {
+      "number": 5852490,
+      "hash": "0x80fbbd121fa8809abb293c9106b35775e3ecb7e511989f70f1f74bee60bcd68e",
+      "timestamp": 1529940419
+    },
+    "contract_self_balance_qnt": 9550900.795496847,
+    "event_minted_minus_self_balance_qnt": 14880358.236318517,
+    "zero_address_balance_qnt": 0.0,
+    "crowdsale_address": "0x398e41ac3d5972b4bac2320cd130c7a25ca446f7",
+    "crowdsale_code_bytes": 7613,
+    "crowdsale_owner": "0xf5e38bbedc78efea055e0c56035adb320e64c4bc",
+    "crowdsale_inSale": false,
+    "crowdsale_inPresale": false,
+    "activity": {
+      "recent_7d": {
+        "from_block": 26703007,
+        "to_block": 26753035,
+        "transfers": 22013,
+        "distinct_parties": 6613,
+        "distinct_senders": 3762,
+        "distinct_receivers": 5299,
+        "gross_qnt": 617498.3966672661,
+        "largest_sender_transfer_share_pct": 8.54949348112479,
+        "largest_sender_gross_qnt_share_pct": 18.16382206097244
+      },
+      "prior_7d": {
+        "from_block": 26652844,
+        "to_block": 26703006,
+        "transfers": 22247,
+        "distinct_parties": 6196,
+        "distinct_senders": 3588,
+        "distinct_receivers": 4999,
+        "gross_qnt": 663032.6764090986,
+        "largest_sender_transfer_share_pct": 5.937879264619949,
+        "largest_sender_gross_qnt_share_pct": 6.86777416289623
+      }
+    },
+    "recent_vs_prior_distinct_parties_pct": 6.730148482892195,
+    "recent_vs_prior_transfers_pct": -1.0518272126578854,
+    "recent_vs_prior_gross_qnt_pct": -6.867577023268345,
+    "sampled_top20_excluding_self_qnt": 5313640.112133216,
+    "sampled_top5_excluding_self_qnt": 2267212.57362045,
+    "sampled_historically_disclosed_binance_qnt": 531137.37959864,
+    "sampled_excluding_self_and_historical_binance_qnt": 4782502.732534576
+  }
+}
